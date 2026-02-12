@@ -1,2 +1,2 @@
 # beispiel2
-Ich habe einige Ubungen mithilfe Java gemacht
+Ich habe einige Ubungen mithilfe Java gemacht (bald)
